@@ -1,0 +1,499 @@
+{
+ "version": 1,
+ "updated": "2026-12-19",
+ "posts": [
+  {
+   "id": "026",
+   "title": "彼女へ贈るクリスマスギフト",
+   "forWhom": "彼女へ",
+   "budget": "5,000〜10,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "JILL STUART",
+     "name": "ベッドタイムギフト（限定）",
+     "price": 4950,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "SABON",
+     "name": "トレジャーギフト（ホリデー）",
+     "price": 4950,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "Jo Malone London",
+     "name": "クリスマス オーナメント クリーム",
+     "price": 5170,
+     "genre": "cosmetics",
+     "url": "https://www.jomalone.jp/"
+    },
+    {
+     "brand": "SABON",
+     "name": "ミニボディケアキット（限定）",
+     "price": 5280,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "L'OCCITANE",
+     "name": "ニュイ アン ピネード ハンドケアデュオ",
+     "price": 5500,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "2ボーダーブランケット",
+     "price": 5940,
+     "genre": "homeGoods",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "kate spade",
+     "name": "ミニ ボウ ピアス",
+     "price": 6820,
+     "genre": "fashion",
+     "url": "https://www.katespade.jp/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ジェラートハーフケット",
+     "price": 7150,
+     "genre": "homeGoods",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "kate spade",
+     "name": "パヴェ ハート ピアス",
+     "price": 7392,
+     "genre": "fashion",
+     "url": "https://www.katespade.jp/"
+    },
+    {
+     "brand": "kate spade",
+     "name": "ミニ ボウ パール ペンダント",
+     "price": 9240,
+     "genre": "fashion",
+     "url": "https://www.katespade.jp/"
+    },
+    {
+     "brand": "L'OCCITANE",
+     "name": "サフランボワゼ トリオ",
+     "price": 9900,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    },
+    {
+     "brand": "SABON",
+     "name": "オードパルファン 30mL デザート オブ ローズ",
+     "price": 9900,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    }
+   ]
+  },
+  {
+   "id": "025",
+   "title": "彼氏へ贈るクリスマスギフト",
+   "forWhom": "彼氏へ",
+   "budget": "5,000〜10,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "gelato pique HOMME",
+     "name": "ジェラートルームシューズ",
+     "price": 5390,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "Anker",
+     "name": "622 マグネット式バッテリー",
+     "price": 5490,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    },
+    {
+     "brand": "gelato pique HOMME",
+     "name": "2ボーダーブランケット",
+     "price": 5940,
+     "genre": "homeGoods",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Watch Gloves",
+     "price": 6050,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Alec Wallet",
+     "price": 6380,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "NEW ERA",
+     "name": "9TWENTY メリノウール",
+     "price": 6600,
+     "genre": "fashion",
+     "url": "https://www.neweracap.jp/"
+    },
+    {
+     "brand": "STÜSSY",
+     "name": "UTILITY GLOVES 2-PACK",
+     "price": 7150,
+     "genre": "fashion",
+     "url": "https://jp.stussy.com/"
+    },
+    {
+     "brand": "Jo Malone London",
+     "name": "フェスティブ コロン デュオ",
+     "price": 7260,
+     "genre": "cosmetics",
+     "url": "https://www.jomalone.jp/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "ミニジャケット キーホルダー",
+     "price": 7480,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "STÜSSY",
+     "name": "CUFF BEANIE STOCK",
+     "price": 8800,
+     "genre": "fashion",
+     "url": "https://jp.stussy.com/"
+    },
+    {
+     "brand": "Anker",
+     "name": "Soundcore Boom Go 3i",
+     "price": 8990,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    },
+    {
+     "brand": "STÜSSY",
+     "name": "BASIC STÜSSY CAP",
+     "price": 9900,
+     "genre": "fashion",
+     "url": "https://jp.stussy.com/"
+    },
+    {
+     "brand": "Anker",
+     "name": "Soundcore P42i",
+     "price": 9990,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    }
+   ]
+  },
+  {
+   "id": "024",
+   "title": "彼女へ贈るクリスマスギフト",
+   "forWhom": "彼女へ",
+   "budget": "3,000〜5,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "gelato pique",
+     "name": "ベアさがら2ボーダーソックス",
+     "price": 3190,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "スムーズィー3ボーダーヘアバンド",
+     "price": 3190,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "L'OCCITANE",
+     "name": "ハンドクリームデュオ ローズ",
+     "price": 3300,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    },
+    {
+     "brand": "SABON",
+     "name": "バスタイムギフト（ホリデー）",
+     "price": 3520,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "JILL STUART",
+     "name": "バスタイムギフト（限定）",
+     "price": 3630,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "SABON",
+     "name": "トラベルキット（限定）",
+     "price": 3960,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "SABON",
+     "name": "モイスチャーギフト（ホリデー）",
+     "price": 4070,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "SABON",
+     "name": "キャンドル ジャスミン＆ヒヤシンス",
+     "price": 4290,
+     "genre": "homeGoods",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ハートフリルチュールシュシュ",
+     "price": 4290,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ジェラートルームシューズ",
+     "price": 4840,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "DIOR",
+     "name": "アディクト リップ グロウ オイル",
+     "price": 4950,
+     "genre": "cosmetics",
+     "url": "https://www.dior.com/ja_jp"
+    },
+    {
+     "brand": "L'OCCITANE",
+     "name": "ホリデー ハンドクリームトリオ",
+     "price": 4950,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ベアマグカップ（ホリデー）",
+     "price": 4950,
+     "genre": "homeGoods",
+     "url": "https://gelatopique.com/"
+    }
+   ]
+  },
+  {
+   "id": "023",
+   "title": "彼氏へ贈るクリスマスギフト",
+   "forWhom": "彼氏へ",
+   "budget": "1,000〜5,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "NEW ERA",
+     "name": "クルーソックス 3足",
+     "price": 1300,
+     "genre": "fashion",
+     "url": "https://www.neweracap.jp/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "Doodle Logo ソックス",
+     "price": 2200,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "マルチカラーロゴ ソックス",
+     "price": 2420,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "NEW ERA",
+     "name": "キャップ キーホルダー",
+     "price": 2500,
+     "genre": "fashion",
+     "url": "https://www.neweracap.jp/"
+    },
+    {
+     "brand": "STÜSSY",
+     "name": "ATHLETIC CREW SOCK",
+     "price": 2750,
+     "genre": "fashion",
+     "url": "https://jp.stussy.com/"
+    },
+    {
+     "brand": "SABON",
+     "name": "ウェルカムキット ジェントルマン",
+     "price": 3080,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Tシャツ キーチェーン",
+     "price": 3300,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "Anker",
+     "name": "モバイルバッテリー 10000mAh",
+     "price": 3490,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    },
+    {
+     "brand": "STÜSSY",
+     "name": "8 BALL キーチェーン",
+     "price": 3850,
+     "genre": "fashion",
+     "url": "https://jp.stussy.com/"
+    },
+    {
+     "brand": "Anker",
+     "name": "Soundcore Select 4 Go",
+     "price": 3990,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Click キーホルダー",
+     "price": 4400,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Richmond コインケース",
+     "price": 4620,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "ソックス ギフトセット",
+     "price": 4840,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "Anker",
+     "name": "Zolo モバイルバッテリー 20000mAh",
+     "price": 4990,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    }
+   ]
+  },
+  {
+   "id": "022",
+   "title": "彼女へ贈るクリスマスギフト",
+   "forWhom": "彼女へ",
+   "budget": "1,000〜3,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "SABON",
+     "name": "ボディスクラブ TOKYO 60g",
+     "price": 1320,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "SABON",
+     "name": "シャワーオイル 100mL TOKYO",
+     "price": 1430,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ハンドソープ",
+     "price": 1430,
+     "genre": "cosmetics",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "SABON",
+     "name": "ハンドクリーム ジャスミン 30mL",
+     "price": 1650,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "L'OCCITANE",
+     "name": "シア ハンドクリーム 30mL",
+     "price": 1870,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    },
+    {
+     "brand": "JILL STUART",
+     "name": "ナイトケアギフト（限定）",
+     "price": 1980,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "キャリーポーチ",
+     "price": 2200,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ホビートートバッグ",
+     "price": 2310,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ジェラート2ボーダーソックス",
+     "price": 2420,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ジェラート2ボーダーヘアバンド",
+     "price": 2750,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "SABON",
+     "name": "ミニシャワートリオ",
+     "price": 2860,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "L'OCCITANE",
+     "name": "カドー ド ジョワ 4本",
+     "price": 2970,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    }
+   ]
+  }
+ ]
+}
