@@ -1,6 +1,7 @@
 {
  "version": 1,
  "updated": "2026-12-19",
+ "account": "https://www.tiktok.com/@giftmate_gifts",
  "posts": [
   {
    "id": "026",
@@ -106,7 +107,7 @@
      "brand": "gelato pique HOMME",
      "name": "ジェラートルームシューズ",
      "price": 5390,
-     "genre": "fashion",
+     "genre": "homeGoods",
      "url": "https://gelatopique.com/"
     },
     {
@@ -269,7 +270,7 @@
      "brand": "gelato pique",
      "name": "ジェラートルームシューズ",
      "price": 4840,
-     "genre": "fashion",
+     "genre": "homeGoods",
      "url": "https://gelatopique.com/"
     },
     {
@@ -492,6 +493,1763 @@
      "price": 2970,
      "genre": "cosmetics",
      "url": "https://jp.loccitane.com/"
+    }
+   ]
+  },
+  {
+   "id": "021",
+   "title": "彼氏へ贈るクリスマスギフト 第8弾",
+   "forWhom": "彼氏へ",
+   "budget": "4,180〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "Carhartt WIP",
+     "name": "Tony Socks（Black / Shady Blue）",
+     "price": 4180,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Acrylic Watch Hat（Tobacco）",
+     "price": 4950,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "STÜSSY",
+     "name": "CREW CAP（Black）",
+     "price": 9900,
+     "genre": "fashion",
+     "url": "https://jp.stussy.com/"
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Clan Scarf（Black）",
+     "price": 13200,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "YVES SAINT LAURENT",
+     "name": "Y MEN オーデトワレ 60mL",
+     "price": 15950,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Maison Kitsuné",
+     "name": "フォーチュン フォックス カードホルダー",
+     "price": 19800,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "020",
+   "title": "彼女へ贈るクリスマスギフト 第7弾",
+   "forWhom": "彼女へ",
+   "budget": "6,050〜22,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "YVES SAINT LAURENT",
+     "name": "ラブシャイン キャンディグレーズ No.5",
+     "price": 6050,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "diptyque",
+     "name": "ミニキャンドル 3種 サプライズセット（ホリデー限定）",
+     "price": 9790,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "Maison Margiela",
+     "name": "レプリカ レイジーサンデー モーニング 30mL",
+     "price": 12210,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Maison Kitsuné",
+     "name": "ダブル フォックスヘッド トートバッグ",
+     "price": 13200,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "YVES SAINT LAURENT",
+     "name": "リブレ オーデパルファム 30mL",
+     "price": 13970,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Maison Kitsuné",
+     "name": "ベイビー フォックス ビーニー",
+     "price": 18700,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "SWAROVSKI",
+     "name": "Mesmera ネックレス ハート",
+     "price": 22000,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "019",
+   "title": "彼氏へ贈るクリスマスギフト 第7弾",
+   "forWhom": "彼氏へ",
+   "budget": "6,050〜18,150円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "Maison Kitsuné",
+     "name": "フォックスヘッド ソックス",
+     "price": 6050,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ARC'TERYX",
+     "name": "マンティス 2 ウエストパック",
+     "price": 8470,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Carhartt WIP",
+     "name": "Vegas カードホルダー（レザー）",
+     "price": 8800,
+     "genre": "fashion",
+     "url": "https://carhartt-wip.jp/"
+    },
+    {
+     "brand": "Maison Margiela",
+     "name": "レプリカ ジャズ クラブ 30mL",
+     "price": 12210,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "YVES SAINT LAURENT",
+     "name": "MYSLF オーデパルファム 60mL",
+     "price": 17380,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Maison Kitsuné",
+     "name": "プロフィール フォックス ビーニー",
+     "price": 18150,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "018",
+   "title": "彼女へ贈るクリスマスギフト 第6弾",
+   "forWhom": "彼女へ",
+   "budget": "2,970〜22,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "L'OCCITANE",
+     "name": "カドー ド ジョワ 4本（ホリデー限定ハンドクリーム）",
+     "price": 2970,
+     "genre": "cosmetics",
+     "url": "https://jp.loccitane.com/"
+    },
+    {
+     "brand": "SABON",
+     "name": "ボディスクラブ ゴールデン・シトラス（ホリデー限定）",
+     "price": 4730,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "kate spade new york",
+     "name": "キャビア アンド クリムゾン リップスティック ピアス",
+     "price": 9240,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "SABON",
+     "name": "ビューティーボックス 2026（人気7品入り）",
+     "price": 11000,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "canal 4℃",
+     "name": "クリスマス限定 シルバー ネックレス",
+     "price": 13970,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "kate spade new york",
+     "name": "ミニ ジップ カード ケース",
+     "price": 16500,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "FURLA",
+     "name": "Furla Camelia カードケース L",
+     "price": 22000,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "017",
+   "title": "彼氏へ贈るクリスマスギフト 第6弾",
+   "forWhom": "彼氏へ",
+   "budget": "2,640〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "Paul Smith",
+     "name": "シグネチャーストライプ ソックス",
+     "price": 2640,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "Jo Malone London",
+     "name": "ウッド セージ & シー ソルト コロン 30mL",
+     "price": 12100,
+     "genre": "cosmetics",
+     "url": "https://www.jomalone.jp/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "\"Cropped Logo\" カラーステッチベルト",
+     "price": 12100,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "ハイライトステッチ キーケース",
+     "price": 14300,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "DIOR",
+     "name": "ソヴァージュ オードゥ トワレ 60mL",
+     "price": 14300,
+     "genre": "cosmetics",
+     "url": "https://www.dior.com/ja_jp"
+    },
+    {
+     "brand": "CHANEL",
+     "name": "ブルー ドゥ シャネル オードゥ トワレット 50mL",
+     "price": 14630,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "\"Trip\" パッカブル ショルダーバッグ",
+     "price": 17600,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "COACH",
+     "name": "ジップ カード ケース",
+     "price": 19800,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "016",
+   "title": "彼女へ贈るクリスマスギフト 第5弾",
+   "forWhom": "彼女へ",
+   "budget": "4,730〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "gelato pique",
+     "name": "【HOLIDAY】チェックベア柄ティッシュポーチ",
+     "price": 4730,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "gelato pique",
+     "name": "【HOLIDAY】ベアマグカップ",
+     "price": 4950,
+     "genre": "homeGoods",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "DIOR",
+     "name": "ホリデー オファー（リップ マキシマイザー・リップ グロウ入り）",
+     "price": 10670,
+     "genre": "cosmetics",
+     "url": "https://www.dior.com/ja_jp"
+    },
+    {
+     "brand": "Jo Malone London",
+     "name": "イングリッシュ ペアー & フリージア コロン 30mL",
+     "price": 12100,
+     "genre": "cosmetics",
+     "url": "https://www.jomalone.jp/"
+    },
+    {
+     "brand": "COACH",
+     "name": "スモール ジップ アラウンド カード ケース",
+     "price": 15400,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "４℃",
+     "name": "ホリデー限定 シルバー ネックレス",
+     "price": 18700,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "【HOLIDAY】チェックベア 上下セット（オンライン限定）",
+     "price": 19580,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "CHANEL",
+     "name": "リップ アンド ミラー セット（ルージュ ココ ボーム 2色入り）",
+     "price": 19800,
+     "genre": "cosmetics",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "015",
+   "title": "彼氏へ贈るクリスマスギフト 第5弾",
+   "forWhom": "彼氏へ",
+   "budget": "1,980〜18,040円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "POLO RALPH LAUREN",
+     "name": "Polo ベア コットンブレンド クォーター ソックス",
+     "price": 1980,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "レゴ",
+     "name": "サンタクロースのそり",
+     "price": 4980,
+     "genre": "hobby",
+     "url": null
+    },
+    {
+     "brand": "レゴ",
+     "name": "AT-AT ウォーカー ジンジャーブレッド",
+     "price": 9980,
+     "genre": "hobby",
+     "url": null
+    },
+    {
+     "brand": "Ralph's Coffee",
+     "name": "NYC ホリデー タンブラー",
+     "price": 8250,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "POLO RALPH LAUREN",
+     "name": "Polo ベア ビーニー",
+     "price": 13200,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Aesop",
+     "name": "ベイスンサイド セレニティ（洗顔2種のギフトキット）",
+     "price": 11220,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Jo Malone London",
+     "name": "サイプレス & グレープバイン カー ディフューザー セット",
+     "price": 18040,
+     "genre": "homeGoods",
+     "url": "https://www.jomalone.jp/"
+    },
+    {
+     "brand": "Aesop",
+     "name": "タシット トゥルース オードパルファム 30mL",
+     "price": 16830,
+     "genre": "cosmetics",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "014",
+   "title": "彼氏へ贈るクリスマスギフト 第4弾",
+   "forWhom": "彼氏へ",
+   "budget": "3,150〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "スターバックス",
+     "name": "ホリデー2026 ボトルショルダーバッグ",
+     "price": 3150,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "gelato pique HOMME",
+     "name": "【HOLIDAY】ジェラートベアソックス",
+     "price": 4620,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "写ルンです™ ケースセット",
+     "price": 6050,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "thermo mug × Paul Smith",
+     "name": "オールデイ ボトル",
+     "price": 5940,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "gelato pique HOMME",
+     "name": "【HOLIDAY】ジェラートチェックベア ジャガードプルオーバー",
+     "price": 10340,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "CASIO G-SHOCK",
+     "name": "DW-5600RRB-4JF",
+     "price": 14850,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "PORTER",
+     "name": "COUNTER パスケース",
+     "price": 18700,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "LACOSTE",
+     "name": "鹿の子ワントーン クルーネック",
+     "price": 19800,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "013",
+   "title": "彼女へ贈るクリスマスギフト 第4弾",
+   "forWhom": "彼女へ",
+   "budget": "2,750〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "スターバックス",
+     "name": "ホリデー2026 パッカブル ブランケット",
+     "price": 2750,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "Kiehl's",
+     "name": "リップ＆ハンド ミニギフトセット",
+     "price": 2750,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "ポール & ジョー",
+     "name": "リップ & ブラッシュ ボール",
+     "price": 3300,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ホリデー ベビモコ リース風シュシュ",
+     "price": 3850,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "スターバックス",
+     "name": "ホリデー2026 ベアリスタ",
+     "price": 5500,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ラデュレ",
+     "name": "ローズ・プードレ ウジェニー 12個入り",
+     "price": 8100,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "SHIRO",
+     "name": "WARM EDEN オードパルファン",
+     "price": 11220,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "CHANEL",
+     "name": "リップ アンド ミラー セット",
+     "price": 19800,
+     "genre": "cosmetics",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "012",
+   "title": "付き合いたての彼女へ",
+   "forWhom": "彼女へ",
+   "budget": "1,980〜12,100円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "ポール & ジョー",
+     "name": "ハンドケアクリーム リミテッド",
+     "price": 1980,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ジェラート2ボーダー ヘアバンド",
+     "price": 2750,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "Kiehl's",
+     "name": "クリーム UFC ホリデーセット",
+     "price": 4950,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "LED ウォーターキャンドル",
+     "price": 4600,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ラデュレ",
+     "name": "ソレイユ・ドール マカロン 8個入り",
+     "price": 5184,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "2026 クリスマス アドベントカレンダー M",
+     "price": 5200,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "SHIRO",
+     "name": "FIND MY STAR オードパルファン",
+     "price": 11220,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "レザータッセル チャーム",
+     "price": 12100,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    }
+   ]
+  },
+  {
+   "id": "011",
+   "title": "彼氏へ贈るクリスマスギフト 第3弾",
+   "forWhom": "彼氏へ",
+   "budget": "2,200〜15,400円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "LACOSTE",
+     "name": "ワニロゴ ジャカード アンクルソックス 3足セット",
+     "price": 2200,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "THE NORTH FACE",
+     "name": "ジプシーカバーイット",
+     "price": 4070,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "LACOSTE",
+     "name": "ケーブルニット グローブ",
+     "price": 9790,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "gelato pique HOMME",
+     "name": "ベビモコ ルームブーツ",
+     "price": 8580,
+     "genre": "homeGoods",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "Cropped Logo タータンチェック マフラー",
+     "price": 11000,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "Herringbone Jacquard スウェット",
+     "price": 12100,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "gelato pique HOMME",
+     "name": "ホリデー チェックベア ショールカーディガン",
+     "price": 15400,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "PORTER",
+     "name": "DILL カードケース",
+     "price": 15400,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "010",
+   "title": "彼女へ贈るクリスマスギフト 第3弾",
+   "forWhom": "彼女へ",
+   "budget": "1,980〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "Paul Smith",
+     "name": "ストライプ タオルハンカチ",
+     "price": 1980,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "スターバックス",
+     "name": "ホリデー2026 ポーチセット",
+     "price": 2600,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ホリデー ジェラートベア ヘアバンド",
+     "price": 4290,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "ポール & ジョー",
+     "name": "チャーム付 フェイクファー イヤーマフ",
+     "price": 3300,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "SAMANTHAVEGA",
+     "name": "ホリデー ルミナス バッグチャーム",
+     "price": 5500,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "LACOSTE",
+     "name": "ミラーチャーム キーホルダー",
+     "price": 6600,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "Double Ring Motif ピアス",
+     "price": 13200,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "agete",
+     "name": "シルバーダイヤモンド ネックレス",
+     "price": 19800,
+     "genre": "fashion",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "009",
+   "title": "彼氏が喜ぶクリスマスギフト TOP10 第2弾",
+   "forWhom": "彼氏へ",
+   "budget": "3,960〜21,780円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "Kiehl's",
+     "name": "メンズ ホリデーセット",
+     "price": 3960,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "thermo mug × Paul Smith",
+     "name": "ダブルマグ",
+     "price": 4950,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "LACOSTE",
+     "name": "ブラックマットバックル レザーベルト",
+     "price": 9900,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "gelato pique HOMME",
+     "name": "ベビモコベアジャガード プルオーバー",
+     "price": 10340,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "LACOSTE",
+     "name": "メリノウール マフラー",
+     "price": 9900,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Dior",
+     "name": "ソヴァージュ オードゥ トワレ 60ml",
+     "price": 14300,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "PORTER",
+     "name": "DOUBLE パス＆カードケース",
+     "price": 16500,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "CASIO G-SHOCK",
+     "name": "DW-5600MTM-8JF",
+     "price": 15950,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Bose",
+     "name": "QuietComfort Earbuds",
+     "price": 21780,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "ハイライトステッチ 2つ折り財布",
+     "price": 19800,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    }
+   ]
+  },
+  {
+   "id": "008",
+   "title": "彼女へ贈るクリスマスギフト 第2弾",
+   "forWhom": "彼女へ",
+   "budget": "2,090〜17,050円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "gelato pique",
+     "name": "ヘアミスト",
+     "price": 2090,
+     "genre": "cosmetics",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "スターバックス",
+     "name": "ホリデー ベアリスタキーチェーン",
+     "price": 2550,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ポール & ジョー",
+     "name": "リップ スクラブ（ホリデー限定）",
+     "price": 2750,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "ラデュレ",
+     "name": "ロールド・ラング・ド・シャ",
+     "price": 2808,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "Dior",
+     "name": "アディクト リップ マキシマイザー",
+     "price": 4840,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "SHIRO",
+     "name": "サボン ハンド美容液",
+     "price": 3300,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "STAR JEWELRY",
+     "name": "ホリディベア",
+     "price": 4950,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ポール & ジョー",
+     "name": "ネイルオイル＆リップバーム ポーチセット",
+     "price": 3960,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ベビモコベアジャガード プルオーバー",
+     "price": 9790,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "ラデュレ",
+     "name": "クリスマス限定 マカロン15個入り",
+     "price": 9288,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "SAMANTHAVEGA",
+     "name": "シュシュ・巾着セット",
+     "price": 8800,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "ヒーター付きブランケット",
+     "price": 9800,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "CHANEL",
+     "name": "ヘア ミスト アンド リップ セット",
+     "price": 17050,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Samantha Thavasa Petit Choice",
+     "name": "クローバービジュー キーケース",
+     "price": 14300,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Dior",
+     "name": "ホリデー オファー（限定コフレ）",
+     "price": 10670,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "SHIRO",
+     "name": "INNOCENT FORTE オードパルファン",
+     "price": 11220,
+     "genre": "cosmetics",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "007",
+   "title": "付き合いたての彼氏へ",
+   "forWhom": "彼氏へ",
+   "budget": "2,310〜14,850円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "ROTOTO",
+     "name": "ダブルフェイス クルーソックス",
+     "price": 2310,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "LIGHT UP COFFEE",
+     "name": "ドリップバッグ 15個",
+     "price": 2500,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "Minimal",
+     "name": "チョコレートサンドクッキー 4種8粒",
+     "price": 2790,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "COEDO",
+     "name": "クラフトビール 飲み比べ 4種6本",
+     "price": 2980,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "TEA FORTE",
+     "name": "ティーテイスティング 5",
+     "price": 3780,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "ideaco",
+     "name": "タブレットスタンド",
+     "price": 3850,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Klean Kanteen",
+     "name": "ライズ タンブラー 473ml",
+     "price": 4400,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "FUGLEN",
+     "name": "フレンチプレス（豆100g付き）",
+     "price": 4400,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "TIMEMORE",
+     "name": "コーヒースケール Black Mirror",
+     "price": 7800,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "COEDO",
+     "name": "カジュアルセット 缶24本",
+     "price": 7929,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "Minimal",
+     "name": "定番スイーツセット",
+     "price": 8480,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "NIPLUX",
+     "name": "NECK RELAX（首もみ機）",
+     "price": 9680,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Shokz",
+     "name": "OPENMOVE 骨伝導イヤホン",
+     "price": 11880,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "TEA FORTE",
+     "name": "セレクト20",
+     "price": 11890,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "TIMEMORE",
+     "name": "手挽きコーヒーミル C3S",
+     "price": 13180,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "cado",
+     "name": "Atmos. ルームフレグランス",
+     "price": 14850,
+     "genre": "homeGoods",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "006",
+   "title": "職場・友だちへのプチギフト 〜1,000円",
+   "forWhom": "職場・友だちへ",
+   "budget": "421〜1,000円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "カルディ",
+     "name": "ホリデークッキー缶 シマエナガ柄",
+     "price": 429,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "ヨックモック",
+     "name": "フィナンシェ ランゴ・ドール 2種6本入",
+     "price": 1000,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "ONIBUS COFFEE",
+     "name": "ヴィーガンメープルクッキー 4個入",
+     "price": 594,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "猿田彦珈琲",
+     "name": "スペシャルコーヒークッキー",
+     "price": 421,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "フェルナンダ",
+     "name": "リッチハンドクリーム ブラックティー",
+     "price": 693,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Laline",
+     "name": "ミネラル ハンドクリーム 10ml",
+     "price": 800,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "MARKS&WEB",
+     "name": "モイスチャーハンドクリーム 30g",
+     "price": 990,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "MIND MOMENT",
+     "name": "ハンドセラム",
+     "price": 990,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "SOU・SOU",
+     "name": "足袋下（乙女心）",
+     "price": 880,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "アフタヌーンティー",
+     "name": "刺繍ミニタオル ショートケーキ",
+     "price": 770,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "MARKS&WEB",
+     "name": "コットンポーチ S レッド",
+     "price": 450,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ちいかわ",
+     "name": "木製コースター",
+     "price": 770,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "丸山珈琲",
+     "name": "ドリップバッグ「ありがとう」2個入",
+     "price": 510,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "一保堂茶舗",
+     "name": "宇治清水（甘い抹茶）",
+     "price": 648,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "English Tea Shop",
+     "name": "デカフェ紅茶 MOONLIGHT BLANKET",
+     "price": 756,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "猿田彦珈琲",
+     "name": "大吉ブレンド ドリップバッグ 5枚入",
+     "price": 960,
+     "genre": "drink",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "005",
+   "title": "彼女へ コスメ以外",
+   "forWhom": "彼女へ",
+   "budget": "1,980〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "TEA POND",
+     "name": "クリスマスストーリー ツリー缶",
+     "price": 2484,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "ダンデライオン・チョコレート",
+     "name": "ホットチョコレートミックス",
+     "price": 2700,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "TENERITA",
+     "name": "超甘撚りタオル アイマスク",
+     "price": 2750,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ムーミン",
+     "name": "ひざ掛け（リトルミイ）",
+     "price": 1980,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "マリメッコ",
+     "name": "Unikko マグカップ 250ml",
+     "price": 4730,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "BRUNO",
+     "name": "ボリュームノブスピーカー",
+     "price": 4950,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Toffy",
+     "name": "ふわふわリング加湿器",
+     "price": 3960,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "HARNEY & SONS",
+     "name": "ホワイト・クリスマス 20袋入り缶",
+     "price": 3780,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "アニヤ・ハインドマーチ",
+     "name": "Eyes コーヒー・カップ",
+     "price": 8800,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ビタントニオ",
+     "name": "ワッフル＆ホットサンドベーカー",
+     "price": 8800,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ダンデライオン・チョコレート",
+     "name": "チョコレートバー＆ガトーショコラ ギフトボックス",
+     "price": 8200,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "青山フラワーマーケット",
+     "name": "赤バラ6本のブーケ",
+     "price": 6930,
+     "genre": "other",
+     "url": null
+    },
+    {
+     "brand": "マリメッコ",
+     "name": "Unikko カードホルダー",
+     "price": 14300,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "KAPOK KNOT×tet.",
+     "name": "リンクルグローブ",
+     "price": 11000,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "LAVENHAM",
+     "name": "キルテッド トートバッグ",
+     "price": 19800,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "アニヤ・ハインドマーチ",
+     "name": "Happy Days キャンドル",
+     "price": 13200,
+     "genre": "homeGoods",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "004",
+   "title": "彼氏へ 実用的で毎日使える物",
+   "forWhom": "彼氏へ",
+   "budget": "2,200〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "Tabio",
+     "name": "表糸ピュアウール ワイドリブソックス",
+     "price": 2200,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "貝印",
+     "name": "関孫六 ツメキリ type101 ゴールド",
+     "price": 2420,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ブルーボトルコーヒー",
+     "name": "ウィンターブレンド",
+     "price": 2550,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "MOFT",
+     "name": "MOFT X スマホスタンド",
+     "price": 2880,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Hydro Flask",
+     "name": "12oz クローズブル コーヒーマグ",
+     "price": 4290,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "Wpc.",
+     "name": "IZA 耐風 折りたたみ傘",
+     "price": 4400,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ATTITU（土屋鞄）",
+     "name": "レザー カードケース",
+     "price": 4400,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "SwitchBot",
+     "name": "GaN 65W 急速充電器",
+     "price": 4980,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Apple",
+     "name": "AirTag",
+     "price": 5480,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "土屋鞄製造所",
+     "name": "ナチューラ ヌメ革キーホルダー",
+     "price": 6600,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ZERO HALLIBURTON",
+     "name": "耐衝撃 iPhone ケース",
+     "price": 8800,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "ソニー",
+     "name": "ワイヤレスイヤホン WF-C510",
+     "price": 9900,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "ZERO HALLIBURTON",
+     "name": "スライドロック ベルト",
+     "price": 14300,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Amazfit",
+     "name": "Bip 6 スマートウォッチ",
+     "price": 15800,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "abrAsus",
+     "name": "薄い財布",
+     "price": 18200,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "SwitchBot",
+     "name": "気化式加湿器",
+     "price": 19800,
+     "genre": "gadget",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "003",
+   "title": "クリスマスのプレゼント交換 〜3,000円",
+   "forWhom": "プレゼント交換",
+   "budget": "837〜2,916円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "ロイズ",
+     "name": "クリスマスプチセット",
+     "price": 837,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "ルピシア",
+     "name": "ティーバッグセット 5種",
+     "price": 850,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "中川政七商店",
+     "name": "「彩り豊かな」花ふきん",
+     "price": 880,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "スノードーム サンタ S",
+     "price": 1000,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "キルティング 3WAY ポータブルひざ掛け",
+     "price": 1600,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "KINTO",
+     "name": "MUI マグ 260ml",
+     "price": 1760,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "アンリ・シャルパンティエ",
+     "name": "ショコラ・ノエル・アソート S",
+     "price": 1944,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "フラッフィーカバー チャーム付き ハンドクリーム",
+     "price": 1980,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "ザ・ボディショップ",
+     "name": "ミニシャワー トリオ S",
+     "price": 2310,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Francfranc",
+     "name": "ウォームフリース ルームシューズ",
+     "price": 2700,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ルピシア",
+     "name": "ティーバッグセット 20種",
+     "price": 2900,
+     "genre": "drink",
+     "url": null
+    },
+    {
+     "brand": "ロイズ",
+     "name": "シュトーレン",
+     "price": 2916,
+     "genre": "food",
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "002",
+   "title": "彼女へ贈るクリスマスギフト",
+   "forWhom": "彼女へ",
+   "budget": "1,320〜19,800円",
+   "tiktokURL": null,
+   "items": [
+    {
+     "brand": "ロクシタン",
+     "name": "チェリーブロッサム パフュームド ハンドクリーム 30mL",
+     "price": 1870,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "ジルスチュアート",
+     "name": "ホワイトフローラル リップマスク",
+     "price": 1980,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "SABON",
+     "name": "ボディスクラブ 60g パチュリ・ラベンダー・バニラ",
+     "price": 1320,
+     "genre": "cosmetics",
+     "url": "https://sabon.co.jp/"
+    },
+    {
+     "brand": "GODIVA",
+     "name": "プティフール アソートメント 7粒入",
+     "price": 2916,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "Aesop",
+     "name": "アンドラム アロマティック ハンドバーム（限定）",
+     "price": 4290,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ホリデー ジェラートベアソックス",
+     "price": 4290,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "STANLEY",
+     "name": "カフェトゥーゴー 12oz ローズクォーツ",
+     "price": 4070,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "Laline",
+     "name": "ファイアローステッドバニラ ミニクリームセット",
+     "price": 3500,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "ジョー マローン ロンドン",
+     "name": "フェスティブ コロン デュオ",
+     "price": 7260,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Canal 4℃",
+     "name": "シルバー フラワー ネックレス",
+     "price": 9900,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "ジルスチュアート",
+     "name": "ドロージープリンセス コレクション",
+     "price": 9350,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "ロクシタン",
+     "name": "13days アドベントカレンダー 2026",
+     "price": 9900,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "COACH",
+     "name": "ピロー キルティング カードケース",
+     "price": 19800,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Cartier",
+     "name": "フェミニン ディスカバリー セット",
+     "price": 14520,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "gelato pique",
+     "name": "ホリデー チェックベアジャガード 上下セット",
+     "price": 17710,
+     "genre": "fashion",
+     "url": "https://gelatopique.com/"
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "マルチチャーム リップケース",
+     "price": 15400,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    }
+   ]
+  },
+  {
+   "id": "001",
+   "title": "彼氏へ贈るクリスマスギフト",
+   "forWhom": "彼氏へ",
+   "budget": "1,430〜19,800円",
+   "tiktokURL": "https://vt.tiktok.com/ZSGqmvTgx/",
+   "items": [
+    {
+     "brand": "今治謹製",
+     "name": "古色ゆかりいろ タオルセット（ネイビー）",
+     "price": 2750,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "ロクシタン",
+     "name": "シア ハンドクリーム 30mL",
+     "price": 1870,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "リンツ",
+     "name": "リンドール ギフトボックス 8個入",
+     "price": 1980,
+     "genre": "food",
+     "url": null
+    },
+    {
+     "brand": "キールズ",
+     "name": "リップ バーム No.1",
+     "price": 1430,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "STANLEY",
+     "name": "カフェトゥーゴー 真空断熱マグ 12oz",
+     "price": 4070,
+     "genre": "homeGoods",
+     "url": null
+    },
+    {
+     "brand": "THE NORTH FACE",
+     "name": "ショートリブビーニー",
+     "price": 4950,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Anker",
+     "name": "Zolo Power Bank 10000mAh",
+     "price": 4990,
+     "genre": "gadget",
+     "url": "https://www.ankerjapan.com/"
+    },
+    {
+     "brand": "New Era",
+     "name": "9TWENTY ボアフリース",
+     "price": 4950,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "PORTER",
+     "name": "フリースタイル カードケース",
+     "price": 9900,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "THE NORTH FACE",
+     "name": "ヌプシ イーチップグローブ",
+     "price": 9350,
+     "genre": "fashion",
+     "url": null
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "アンダーウェア ギフトセット",
+     "price": 8580,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "Aesop",
+     "name": "シェアリング ストーリーズ",
+     "price": 6930,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "CASIO G-SHOCK",
+     "name": "GA-2100-1A1JF",
+     "price": 17600,
+     "genre": "gadget",
+     "url": null
+    },
+    {
+     "brand": "Paul Smith",
+     "name": "ストライプコーナー キーケース",
+     "price": 19800,
+     "genre": "fashion",
+     "url": "https://www.paulsmith.co.jp/"
+    },
+    {
+     "brand": "ジョー マローン ロンドン",
+     "name": "ウッド セージ & シー ソルト コロン 30mL",
+     "price": 12100,
+     "genre": "cosmetics",
+     "url": null
+    },
+    {
+     "brand": "Polo Ralph Lauren",
+     "name": "Polo ベア ニット スカーフ",
+     "price": 16500,
+     "genre": "fashion",
+     "url": null
     }
    ]
   }
